@@ -19,7 +19,7 @@ final class MessagesViewController: MSMessagesAppViewController {
         // Called when the extension is about to move from the inactive to active state.
         // This will happen when the extension is about to present UI.
         
-        // Use this method to configure the extension and restore previously stored state.
+        // URL Invocation on Message Bubble tap
         if let url = conversation.selectedMessage?.url {
             extensionContext?.open(url, completionHandler: nil)
         }

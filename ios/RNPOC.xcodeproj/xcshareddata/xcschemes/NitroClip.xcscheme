@@ -32,7 +32,7 @@
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"
-      appClipInvocationURLString = "https://awaisalikolachi.vercel.app/clip?id=asset1"
+      appClipInvocationURLString = "https://awaisalikolachi.vercel.app/clip?id=asset3"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       launchStyle = "0"
@@ -54,7 +54,7 @@
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
-      appClipInvocationURLString = "https://awaisalikolachi.vercel.app/clip?id=asset1"
+      appClipInvocationURLString = "https://awaisalikolachi.vercel.app/clip?id=asset3"
       shouldUseLaunchSchemeArgsEnv = "YES"
       savedToolIdentifier = ""
       useCustomWorkingDirectory = "NO"

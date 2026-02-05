@@ -60,6 +60,10 @@ REACT_NATIVE_XCODE="$REACT_NATIVE_PATH/scripts/react-native-xcode.sh"
 /bin/sh -c "ENTRY_FILE=index.clip.js BUNDLE_OUTPUT=$CONFIGURATION_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/main.jsbundle $WITH_ENVIRONMENT $REACT_NATIVE_XCODE"
 ```
 
+## Extension Memory Usage Limits
+Apple limits app extension's mmemory budget, keeping that in mind;
+- **NitroExtension** uses memory under 10 MBs, making its load time faster and improves performance
+
 ## Associated Domains
 Associated Domains are configured as:
 - Main app: `applinks:awaisalikolachi.vercel.app`
